@@ -1,0 +1,6 @@
+{
+  "name": "FFBC — Inspecteur CSV",
+  "description": "Outil de vérification des colonnes et des valeurs uniques d'un fichier CSV (test fichier Competitors).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
