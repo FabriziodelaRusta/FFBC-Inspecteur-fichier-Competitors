@@ -279,7 +279,7 @@ export default function App() {
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between gap-8 px-4 sm:px-6">
           <span className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0">
-            FFBC — Inspecteur CSV
+            Inspecteur CSV
           </span>
 
           <div className="flex items-center gap-3 shrink-0">

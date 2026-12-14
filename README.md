@@ -1,4 +1,4 @@
-# FFBC — Inspecteur CSV
+# Inspecteur CSV
 
 Application web de vérification de fichiers CSV : affichage du nombre de lignes à côté du nom du fichier, liste des colonnes issues de la première ligne, valeurs uniques avec occurrences (cellules vides comprises), filtrage multiniveaux en cascade et aperçu des 100 premiers enregistrements correspondants.
 
